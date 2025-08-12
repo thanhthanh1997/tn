@@ -1,0 +1,222 @@
+[07-Aug-2025 16:44:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'admin@gmail.com' for key 'Users.email' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:49
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(49): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 49
+[08-Aug-2025 16:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'vuihtop_tracnghiem.quiz_history' doesn't exist in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:108
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(108): mysqli->prepare()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 108
+[08-Aug-2025 17:00:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'vuihtop_tracnghiem.quiz_history' doesn't exist in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:108
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(108): mysqli->prepare()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 108
+[08-Aug-2025 17:14:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'vuihtop_tracnghiem.quiz_history' doesn't exist in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:153
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(153): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 153
+[08-Aug-2025 17:14:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'vuihtop_tracnghiem.quiz_history' doesn't exist in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:153
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(153): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 153
+[09-Aug-2025 16:46:23 UTC] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 382
+[09-Aug-2025 17:02:48 UTC] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 396
+[09-Aug-2025 17:03:19 UTC] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 396
+[10-Aug-2025 05:43:50 UTC] PHP Parse error:  syntax error, unexpected token ")" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 905
+[10-Aug-2025 05:43:59 UTC] PHP Parse error:  syntax error, unexpected token ")" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 905
+[10-Aug-2025 08:52:26 UTC] PHP Warning:  Undefined array key "sessionId" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 199
+[10-Aug-2025 08:52:39 UTC] PHP Warning:  Undefined array key "sessionId" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 199
+[10-Aug-2025 08:53:09 UTC] PHP Warning:  Undefined array key "sessionId" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 199
+[10-Aug-2025 09:17:06 UTC] PHP Fatal error:  Uncaught ArgumentCountError: mysqli::prepare() expects exactly 1 argument, 0 given in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:210
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(210): mysqli->prepare()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 210
+[10-Aug-2025 09:37:00 UTC] PHP Fatal error:  Uncaught ArgumentCountError: mysqli::prepare() expects exactly 1 argument, 0 given in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:210
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(210): mysqli->prepare()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 210
+[10-Aug-2025 09:37:09 UTC] PHP Fatal error:  Uncaught ArgumentCountError: mysqli::prepare() expects exactly 1 argument, 0 given in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:210
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(210): mysqli->prepare()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 210
+[10-Aug-2025 10:04:28 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:28 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:30 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:30 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:39 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:39 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:43 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:43 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:04:45 UTC] PHP Warning:  Undefined variable $action in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 29
+[10-Aug-2025 10:22:42 UTC] PHP Parse error:  syntax error, unexpected token "case" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 592
+[10-Aug-2025 10:22:42 UTC] PHP Parse error:  syntax error, unexpected token "case" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 592
+[10-Aug-2025 10:23:24 UTC] PHP Parse error:  syntax error, unexpected token "case" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 592
+[10-Aug-2025 10:23:24 UTC] PHP Parse error:  syntax error, unexpected token "case" in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 592
+[10-Aug-2025 14:03:32 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:03:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:03:33 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:03:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:03:37 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:03:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:05:15 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:05:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 19
+[10-Aug-2025 14:06:27 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:06:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:15:43 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:15:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:16:44 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:16:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:16:46 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:16:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:18:21 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:18:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 22
+[10-Aug-2025 14:22:23 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:22:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:22:34 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:22:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:28:08 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:28:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:09 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:15 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:17 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:18 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:30:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:07 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:10 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:12 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:12 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:13 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 14:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 11
+[10-Aug-2025 15:41:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 15:42:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:01:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:11:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:11:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:12:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:16:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[10-Aug-2025 16:18:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:589
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(589): mysqli->query()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 589
+[11-Aug-2025 08:44:09 UTC] PHP Warning:  Undefined variable $post in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 204
+[11-Aug-2025 11:54:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'selected_option' cannot be null in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:316
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(316): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 316
+[11-Aug-2025 11:54:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'selected_option' cannot be null in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:316
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(316): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 316
+[11-Aug-2025 11:55:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'selected_option' cannot be null in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php:316
+Stack trace:
+#0 /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php(316): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/vuihtop/ALL/tracnghiem.sourcevip.net/api/index.php on line 316
